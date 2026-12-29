@@ -1,0 +1,5 @@
+# API キー（GitHub に上げない）
+.env*
+# 動画を作るときの作業フォルダ（道具・画像・音声が入る）
+video-work/
+.DS_Store

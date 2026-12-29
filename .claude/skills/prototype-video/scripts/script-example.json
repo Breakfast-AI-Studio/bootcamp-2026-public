@@ -1,0 +1,31 @@
+{
+  "title": "経費の申請が、写真1枚で終わる",
+  "subtitle": "新しい申請画面の紹介",
+  "source": "（プロトタイプの HTML ファイル、または http://localhost:3000 など）",
+  "screen": "desktop",
+  "voice": "Charon",
+  "style": "落ち着いて、はっきりと、初めて聞く人に説明するように",
+  "intro": { "speech": "経費の申請を、写真1枚で終わらせる画面を作りました。" },
+  "scenes": [
+    {
+      "id": "start",
+      "caption": "領収書の写真を選びます",
+      "speech": "まず、領収書の写真を選びます。",
+      "mark": "#photo"
+    },
+    {
+      "id": "filled",
+      "caption": "金額は、自動で入ります",
+      "speech": "すると、日付と金額が自動で入ります。打ち込む必要はありません。",
+      "do": [{ "click": "#photo" }, { "wait": 500 }],
+      "mark": "#amount"
+    },
+    {
+      "id": "done",
+      "caption": "確かめて、押すだけ",
+      "speech": "あとは、確かめて、申請するボタンを押すだけです。",
+      "do": [{ "click": "text=申請する" }]
+    }
+  ],
+  "outro": { "text": "入力の手間を、なくします", "speech": "入力の手間をなくして、申請をすぐ終わらせます。" }
+}
